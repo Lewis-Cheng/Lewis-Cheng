@@ -65,14 +65,14 @@ CURATED_REPOS = [
         ],
     },
     {
-        "name": "hk-border-traffic-analytics",
+        "name": "meme-caption-ai",
         "index": "03",
-        "badge": "(03) Public Data",
+        "badge": "(03) VLM · QLoRA",
         "accent": EMERALD,
         "accent_alt": "#86EFAC",
         "desc_lines": [
-            "11,210 official Hong Kong land border daily records (2021-2024):",
-            "post-reopening regression & decision-tree reporting",
+            "Humor-aware Qwen2-VL-7B fine-tuning with 4-bit NF4 QLoRA,",
+            "CLIP K-Means template split, HumorScorer & Gradio HF Spaces",
         ],
     },
     {

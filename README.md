@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lewis-Cheng/hk-border-traffic-analytics"><img src="./assets/repo-03.svg" width="49%" alt="hk-border-traffic-analytics" /></a>
+  <a href="https://github.com/Lewis-Cheng/meme-caption-ai"><img src="./assets/repo-03.svg" width="49%" alt="meme-caption-ai" /></a>
   <a href="https://github.com/Lewis-Cheng/imbalanced-tabular-classification-pytorch"><img src="./assets/repo-04.svg" width="49%" alt="imbalanced-tabular-classification-pytorch" /></a>
 </p>
 
