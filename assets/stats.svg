@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 192" width="442" height="192" role="img" aria-label="GitHub Stats">
+  <defs>
+    
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif; }
+      .mono { font-family: Consolas, 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace; }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.15; }
+      }
+      .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
+      @keyframes laserUp {
+        0% { transform: translateY(0px); opacity: 0.95; }
+        82% { transform: translateY(-102px); opacity: 0.9; }
+        100% { transform: translateY(-112px); opacity: 0; }
+      }
+      .laser { animation: laserUp 1.85s ease-in infinite; }
+    </style>
+    <clipPath id="langBarClip">
+      <rect x="18" y="138" width="404" height="12" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <rect x="5" y="6" width="434" height="182" rx="10" fill="#111827"/>
+  <rect x="3" y="3" width="434" height="182" rx="10" fill="#FFFFFF" stroke="#111827" stroke-width="1.6"/>
+
+  <!-- Header -->
+  <rect x="18" y="16" width="9" height="9" rx="1.5" fill="#0E94B8"/>
+  <text x="34" y="24.5" class="mono" font-size="11" font-weight="700" fill="#111827">(github stats)</text>
+  <text x="422" y="24.5" text-anchor="end" class="mono" font-size="9.6" fill="#64748B">@lewis-cheng</text>
+  <line x1="3" y1="38" x2="437" y2="38" stroke="#111827" stroke-width="1.2"/>
+
+  <!-- 4 Stat Tiles -->
+  <rect x="18" y="54" width="95" height="66" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="29" y="66" width="7" height="7" rx="1" fill="#0E94B8"/>
+    <text x="41" y="73" class="mono" font-size="9" font-weight="700" fill="#64748B">STARS</text>
+    <text x="30" y="104" class="mono" font-size="22" font-weight="700" fill="#111827">0</text><rect x="121" y="54" width="95" height="66" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="132" y="66" width="7" height="7" rx="1" fill="#2563EB"/>
+    <text x="144" y="73" class="mono" font-size="9" font-weight="700" fill="#64748B">REPOS</text>
+    <text x="133" y="104" class="mono" font-size="22" font-weight="700" fill="#111827">13</text><rect x="224" y="54" width="95" height="66" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="235" y="66" width="7" height="7" rx="1" fill="#16A34A"/>
+    <text x="247" y="73" class="mono" font-size="9" font-weight="700" fill="#64748B">FOLLOWERS</text>
+    <text x="236" y="104" class="mono" font-size="22" font-weight="700" fill="#111827">3</text><rect x="327" y="54" width="95" height="66" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="338" y="66" width="7" height="7" rx="1" fill="#EAB308"/>
+    <text x="350" y="73" class="mono" font-size="9" font-weight="700" fill="#64748B">PULL REQS</text>
+    <text x="339" y="104" class="mono" font-size="22" font-weight="700" fill="#111827">14</text>
+
+  <!-- Language Progress Bar -->
+  <rect x="18" y="138" width="404" height="12" rx="4" fill="#E2E8F0"/>
+  <g clip-path="url(#langBarClip)">
+    <rect x="18.0" y="138" width="207.0" height="12" fill="#0E94B8"/><rect x="225.0" y="138" width="184.2" height="12" fill="#2563EB"/><rect x="409.1" y="138" width="7.1" height="12" fill="#16A34A"/><rect x="416.2" y="138" width="5.8" height="12" fill="#EAB308"/>
+  </g>
+  <rect x="18" y="164" width="7.5" height="7.5" rx="1" fill="#0E94B8"/><text x="29" y="171.2" class="mono" font-size="9.2" font-weight="600" fill="#475569">Jupyter 50%</text><rect x="120" y="164" width="7.5" height="7.5" rx="1" fill="#2563EB"/><text x="131" y="171.2" class="mono" font-size="9.2" font-weight="600" fill="#475569">Python 44%</text><rect x="222" y="164" width="7.5" height="7.5" rx="1" fill="#16A34A"/><text x="233" y="171.2" class="mono" font-size="9.2" font-weight="600" fill="#475569">Shell 2%</text><rect x="324" y="164" width="7.5" height="7.5" rx="1" fill="#EAB308"/><text x="335" y="171.2" class="mono" font-size="9.2" font-weight="600" fill="#475569">Cuda 1%</text>
+</svg>
