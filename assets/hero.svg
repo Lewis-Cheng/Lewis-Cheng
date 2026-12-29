@@ -562,7 +562,7 @@
 
     <!-- KPI 2: Contributions -->
     <rect x="247" y="252" width="8" height="8" rx="1" fill="#2563EB"/>
-    <text x="247" y="286" class="mono" font-size="22" font-weight="700" fill="#111827">45</text>
+    <text x="247" y="286" class="mono" font-size="22" font-weight="700" fill="#111827">61</text>
     <text x="313" y="272" class="sans" font-size="11.5" font-weight="700" fill="#111827">Contributions</text>
     <text x="313" y="287" class="mono" font-size="9.2" fill="#64748B">Last 12 months</text>
 
@@ -576,6 +576,6 @@
     <rect x="693" y="252" width="8" height="8" rx="1" fill="#EAB308"/>
     <text x="693" y="286" class="mono" font-size="19.5" font-weight="700" fill="#111827">Jupyter</text>
     <text x="790" y="272" class="sans" font-size="11.5" font-weight="700" fill="#111827">Top Language</text>
-    <text x="790" y="287" class="mono" font-size="9.2" fill="#64748B">49.9% of code</text>
+    <text x="790" y="287" class="mono" font-size="9.2" fill="#64748B">48.7% of code</text>
   </g>
 </svg>
